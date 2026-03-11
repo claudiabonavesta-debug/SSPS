@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Smart Scam Prevention System</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="background-image"></div>
+    <div class="background-overlay"></div>
+    <header class="header">
+      <div class="nav">
+        <div class="brand">
+          <div class="brand-badge">SS</div>
+          <span>Smart Scam Prevention System</span>
+        </div>
+        <nav class="nav-links">
+          <a href="login.html">Login</a>
+          <a href="signup.html">Sign Up</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="results.html">Results</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="panel">
+        <h1>Student Login</h1>
+        <p>Purpose: Allow students to log into the system.</p>
+        <form data-login-form>
+          <div class="field">
+            <label for="email">Student Email</label>
+            <input id="email" type="email" placeholder="name@student.ac.ke" required />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="••••••••" required />
+          </div>
+          <p class="helper" data-form-message></p>
+          <div class="row">
+            <button class="btn" type="submit">Sign In</button>
+            <button class="btn secondary" type="button">Forgot Password</button>
+          </div>
+        </form>
+        <div class="link-row">
+          <a href="signup.html">Create a new account</a>
+          <a href="dashboard.html">Go to dashboard</a>
+        </div>
+      </section>
+
+      <aside class="aside">
+        <span class="chip">Secure Access</span>
+        <h2>Protect your campus identity</h2>
+        <p class="helper">
+          This login portal verifies student credentials before showing scam alerts, reports, and
+          safety recommendations.
+        </p>
+      </aside>
+    </main>
+    <script src="../assets/js/app.js"></script>
+  </body>
+</html>

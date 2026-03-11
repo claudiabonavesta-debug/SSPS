@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - Smart Scam Prevention System</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="background-image"></div>
+    <div class="background-overlay"></div>
+    <header class="header">
+      <div class="nav">
+        <div class="brand">
+          <div class="brand-badge">SS</div>
+          <span>Smart Scam Prevention System</span>
+        </div>
+        <nav class="nav-links">
+          <a href="login.html">Login</a>
+          <a href="signup.html">Sign Up</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="results.html">Results</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="panel">
+        <h1>Create Account</h1>
+        <p>Purpose: Allow new students to create accounts.</p>
+        <form data-signup-form>
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input id="name" type="text" placeholder="Jane A. Student" required />
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="reg">Registration No.</label>
+              <input id="reg" type="text" placeholder="SCT/1234/2023" required />
+            </div>
+            <div class="field">
+              <label for="campus">Campus</label>
+              <select id="campus" required>
+                <option value="">Select campus</option>
+                <option>Main Campus</option>
+                <option>City Campus</option>
+                <option>West Campus</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="email">Student Email</label>
+            <input id="email" type="email" placeholder="name@student.ac.ke" required />
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="Create a secure password" required />
+          </div>
+          <p class="helper" data-form-message></p>
+          <button class="btn" type="submit">Create Account</button>
+        </form>
+        <div class="link-row">
+          <a href="login.html">Already registered? Login</a>
+          <a href="dashboard.html">Go to dashboard</a>
+        </div>
+      </section>
+
+      <aside class="aside">
+        <span class="chip">Student Safety</span>
+        <h2>Stay ahead of scams</h2>
+        <p class="helper">
+          Once registered, you will receive alerts about suspicious messages and practical safety
+          guidance for online activity.
+        </p>
+      </aside>
+    </main>
+    <script src="../assets/js/app.js"></script>
+  </body>
+</html>

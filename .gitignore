@@ -1,0 +1,20 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# Node (if added later)
+node_modules/
+
+# Build outputs (if added later)
+dist/
+build/

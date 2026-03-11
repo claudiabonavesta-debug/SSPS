@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Smart Scam Prevention System</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="background-image"></div>
+    <div class="background-overlay"></div>
+    <header class="header">
+      <div class="nav">
+        <div class="brand">
+          <div class="brand-badge">SS</div>
+          <span>Smart Scam Prevention System</span>
+        </div>
+        <nav class="nav-links">
+          <a href="login.html">Login</a>
+          <a href="signup.html">Sign Up</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="results.html">Results</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="panel">
+        <h1>Student Dashboard</h1>
+        <p>Purpose: Where students check suspicious messages.</p>
+
+        <form data-dashboard-form>
+          <div class="field">
+            <label for="channel">Channel</label>
+            <select id="channel" required>
+              <option value="">Select channel</option>
+              <option>SMS</option>
+              <option>Email</option>
+              <option>Social Media</option>
+              <option>Messaging App</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Suspicious Message</label>
+            <input id="message" type="text" placeholder="Paste message or link..." required />
+          </div>
+          <button class="btn" type="submit">Analyze Message</button>
+        </form>
+
+        <div class="link-row">
+          <a href="results.html">View results page</a>
+          <a href="login.html">Back to login</a>
+        </div>
+      </section>
+
+      <aside class="aside">
+        <span class="chip">Safety Check</span>
+        <h2>How it works</h2>
+        <p class="helper">
+          Students submit a suspicious message here. The system evaluates common scam indicators,
+          then shows the result on the analysis page.
+        </p>
+      </aside>
+    </main>
+    <script src="../assets/js/app.js"></script>
+  </body>
+</html>
